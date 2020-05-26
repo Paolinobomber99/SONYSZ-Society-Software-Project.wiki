@@ -1,14 +1,14 @@
-##  Descrizione progetto
-La richiesta è stato presa in considerazione in quanto risolve il problema fondamentale dell’organizzazione dei componenti hardware in una complessa catena di negozi. Si dovra creare un server accessibile da qualsiasi sede per facilitare la prenotazione da parte del cliente, il quale avrà bisogno di sapere in quale sede andare il prelevare il prodotto oppure ordinarlo a casa, pagando la consegna.
+##  Descrizione del progetto
+La richiesta è stato presa in considerazione in quanto risolve il problema fondamentale dell’organizzazione dei componenti hardware in una complessa catena di negozi. Si dovrà creare un server accessibile da qualsiasi sede per facilitare la prenotazione da parte del cliente, il quale avrà bisogno di sapere in quale sede andare il prelevare il prodotto oppure ordinarlo a casa, pagando la consegna.
 
-Ogni prodotto dovra essere registrato in quale sede appartiene.
+Ogni prodotto dovrà essere registrato in quale sede appartiene.
 
-Chi potra accede al database:
-- cliente: si registrera tramite un account per vedere in quale sede risiede il prodotto desiderato;
+Chi potrà accede al database:
+- cliente: si registrerà tramite un account per vedere in quale sede risiede il prodotto desiderato;
 - commesso: dovranno avere un account con credenziali speciali, verificato al primo accesso al server.
 
 ## Risultati attesi 
-Uno dei componenti principali a cui dedicare tempo è l’interfaccia front-end. Il prodotto finale dovrà essere user-friendly e facile da utilizzare anche per i meno esperti. I dati di ogni componente hardware e la sua localizazzione sarà salvata in un database con: il tipo di hardware, azienda produttrice, prezzo, descrizione, sede in cui è presente e se è disponibile.
+Uno dei componenti principali a cui dedicare tempo è l’interfaccia front-end. Il prodotto finale dovrà essere user-friendly e facile da utilizzare anche per i meno esperti. I dati di ogni componente hardware e la sua localizzazione sarà salvata in un database con: il tipo di hardware, azienda produttrice, prezzo, descrizione, sede in cui è presente e se è disponibile.
 
 L'interfaccia user-friendly dovrà essere differente dal tipo di utente che che si considera:
 
@@ -52,20 +52,20 @@ Ambito del progetto
 I vincoli che ci sono stati dati dall'azienda BBT SaS, dopo le varie riunioni sono:
 
 Terminali in ogni negozio
-dovranno essere collegatI alla rete interna per collegarsi nel D, saper leggere i codici a barre
+dovranno essere collegati alla rete interna per collegarsi nel D, saper leggere i codici a barre
 Sicurezza nel sito con firewall di ultima generazione
 L'interfaccia
 l'interfaccia dovrà essere userfriendly, cosi che ogni utente si trova a suo agio mentre la usa e sia semplice
-Autentificazione
-al login, che sia cliente o dipendente, si dovra autentificarsi con un documento valido affinche ne dimostri l'autenticità della persona che è dietro lo schermo.
+Autenticazione
+al login, che sia cliente o dipendente, si dovrà autentificarsi con un documento valido affinché ne dimostri l'autenticità della persona che è dietro lo schermo.
 Analisi dei rischi
 I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:
 
 Imprevisti tecnici (errori, problemi o perdita di dati)
 Si supera il budget previsto, anche quello per gli imprevisti
-Superamento del tempo previsto, o per causa di uno sbaglio dei lavoratori o per un indecisione o un cambio di progetto all'aultimo da parte del cliente
+Superamento del tempo previsto, o per causa di uno sbaglio dei lavoratori o per un indecisione o un cambio di progetto all'ultimo da parte del cliente
 La qualità del risultato finale potrebbe non piacere al cliente
-Compromossioni della sicurezza nei sistemi
+Compromissioni della sicurezza nei sistemi
 
 ## Analisi Risorse Umane
 La nostra azienda ha solo due persone disponibili, le quali avranno per forza più ruoli da svolgere:
@@ -77,3 +77,4 @@ La nostra azienda ha solo due persone disponibili, le quali avranno per forza pi
 - Tester - Paolo Pedone
 - Back-end Developer - Paolo Pedone
 - Full-Stack Developer - Curuliuc Seabstian, Paolo Pedone
+![](https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/blob/master/RACI%20SONYSZ%20SOCIETY.PNG?raw=true)
