@@ -78,3 +78,18 @@ La nostra azienda ha solo due persone disponibili, le quali avranno per forza pi
 - Back-end Developer - Paolo Pedone
 - Full-Stack Developer - Curuliuc Seabstian, Paolo Pedone
 ![](https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/blob/master/RACI%20SONYSZ%20SOCIETY.PNG?raw=true)
+## Piano dei costi
+Si dovrà tenere conto di tre variabili dei costi:
+
+- Costi di produzione
+1. Si avranno due dipendenti da pagare per la durata di 3 mesi di lavoro con 1500 EURO al mese ognuno.
+2. Il costo è di 9000 EURO
+- Spese hardware
+1. Costo del database Database: 4000 EURO
+2. Firewall di ultima generazione richiesta dal cliente stesso: 3500 EURO
+3. Costo terminali: 6000 EURO
+- Budget imprevisti
+1. Il budget degli imprevisti è di 4000 EURO.
+2. Le previsioni dei costi in totale sono di 26500 EURO.
+
+Work Breakdownd Structure
