@@ -92,4 +92,7 @@ Si dovrà tenere conto di tre variabili dei costi:
 1. Il budget degli imprevisti è di 4000 EURO.
 2. Le previsioni dei costi in totale sono di 26500 EURO.
 
-Work Breakdownd Structure
+## Work Breakdownd Structure
+![](https://raw.githubusercontent.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/master/wbs.PNG)
+
+## Piano logico temporale
