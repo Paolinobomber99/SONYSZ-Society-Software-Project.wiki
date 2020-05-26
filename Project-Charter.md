@@ -77,6 +77,7 @@ La nostra azienda ha solo due persone disponibili, le quali avranno per forza pi
 - Tester - Paolo Pedone
 - Back-end Developer - Paolo Pedone
 - Full-Stack Developer - Curuliuc Seabstian, Paolo Pedone
+
 ![](https://github.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/blob/master/RACI%20SONYSZ%20SOCIETY.PNG?raw=true)
 ## Piano dei costi
 Si dovrà tenere conto di tre variabili dei costi:
