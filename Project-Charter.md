@@ -96,3 +96,4 @@ Si dovrà tenere conto di tre variabili dei costi:
 ![](https://raw.githubusercontent.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/master/wbs.PNG)
 
 ## Piano logico temporale
+https://raw.githubusercontent.com/Paolinobomber99/SONYSZ-Society-Software-Project/master/Planning%20Roadmap%20(2).png
