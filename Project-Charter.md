@@ -97,3 +97,19 @@ Si dovrà tenere conto di tre variabili dei costi:
 
 ## Piano logico temporale
 ![](https://raw.githubusercontent.com/Paolinobomber99/SONYSZ-Society-Software-Project/master/Planning%20Roadmap%20(2).png)
+
+## Milestones
+- Inizio pianificazione lavoro
+- Generazione tabelle DataBase
+- Installazione DB e Firewall
+- Stesura HLD Document
+- Completate pagine LOGIN e ricerca
+- Completata User Interface per dipendenti e clienti
+- Dimostrazione del terminale al cliente (DEMO)
+- Installazione dei terminali
+- Testing Alpha completato
+- Testing Beta completato
+- Stesura documentazione
+- Installazione sito
+- Formazione dei dipendenti
+- FINE - lavoro
