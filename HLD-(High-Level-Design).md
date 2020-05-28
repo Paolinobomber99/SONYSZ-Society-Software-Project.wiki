@@ -24,7 +24,7 @@ Questa sezione dovrà avere privilegi in più, perciò dovrà essere progettata 
 È necessario ricordare all'utente, qualora sia offline, di connettersi a una rete. Questo controllo è da fare all'avvio dell'applicazione.
 
 # Back-end
-###Middle tier
+### Middle tier
 Il server dovrà essere disponibile negli orari lavorativi, e lo stesso dovrà ricevere molte richieste, quindi dovrà gestire molte richieste nello stesso momento. Lo sviluppo dovrà implementare perciò un sistema di multi-threading per compiere il lavoro simultaneamente. Allo stesso tempo, dovrà impedire alle molte richieste di generare inconsistenza dei dati, perciò dovrà implementare un sistema di lock delle risorse: la soluzione migliore sarebbe usare i monitor.
 
 Inoltre, dovrà essere:
