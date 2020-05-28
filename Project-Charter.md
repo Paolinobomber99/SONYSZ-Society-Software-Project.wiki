@@ -1,5 +1,5 @@
 ##  Descrizione del progetto
-La richiesta è stato presa in considerazione in quanto risolve il problema fondamentale dell’organizzazione dei componenti hardware in una complessa catena di negozi. Si dovrà creare un server accessibile da qualsiasi sede per facilitare la prenotazione da parte del cliente, il quale avrà bisogno di sapere in quale sede andare il prelevare il prodotto oppure ordinarlo a casa, pagando la consegna.
+La richiesta è stato presa in considerazione in quanto risolve il problema fondamentale dell’organizzazione dei **componenti hardware** in una complessa catena di negozi. Si dovrà creare un server accessibile da qualsiasi sede per facilitare la prenotazione da parte del cliente, il quale avrà bisogno di sapere in quale sede andare il prelevare il prodotto oppure ordinarlo a casa, pagando la consegna.
 
 Ogni prodotto dovrà essere registrato in quale sede appartiene.
 
