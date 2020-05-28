@@ -12,4 +12,4 @@ Questi livelli applicativi possono essere installati su macchine diverse, chiama
 - Two Tiered: i tre livelli sono divisi fra una macchina utente, che ospita il front end, e la macchina server, che ospita la logica di accesso ai dati.
 - Three Tiered: ogni livello ha una macchina dedicata. È possibile che l'utente non abbia nessun livello, accendendo al front-end tramite web (es. Dynamic website).
 
-Il client si può distinguere in due categorie: fat client, si trova a livello utente bisogna e costruisce una logica per permettere all'utente di accedere ai dati; il thin client, dove l'applicazione può risparmiare sulla logica applicativa e migliorare le prestazioni anche per computer datati.
+Il client si può distinguere in due categorie: **fat client**, si trova a livello utente bisogna e costruisce una logica per permettere all'utente di accedere ai dati; il **thin client**, dove l'applicazione può risparmiare sulla logica applicativa e migliorare le prestazioni anche per computer datati.
