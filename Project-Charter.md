@@ -20,57 +20,57 @@ L'interfaccia user-friendly dovrà essere differente dal tipo di utente che che 
 1. Aggiunta di un prodotto nel sistema
 - inserimento di un nuovo componente hardware, con attributi: tipo, aziendaProduttrice, prezzo, descrizione, sedeAppartenenza, disponibilità
 2. Ricerca di un prodotto nel sistema
--ricerca con singolo elemento
--ricerca con elementi multipli
-Rimozione di un prodotto dal sistema
-rimozione dalla ricerca
-Terminale
-Componenti Hardware
-Touchscreen
-Scanner codice a barre
-Collegamento alla rete interna tramite scheda Wireless
-Software
-Interfaccia front-end dedicata ai clienti
-Sito
-Login -Tramite ID & password
-Tramite username & password
-Richiesta di recupero ID/username
-Richiesta di recupero password
-Pagina di inserimento del prodotto
-Pagina di ricerca del prodotto
-Ricerca prodotto
-Eliminazione prodotto (per gli utenti autorizzati)
-Prenotazione prodotto
-Attori principali e ruolo
-Project Manager - Curuliuc Sebastian
-Cliente - Azienda BBT SaS
-Sviluppatori - Curuliuc Sebastian, Paolo Pedone
-Autori documenti - Curuliuc Sebastian, Paolo Pedone
-Utenti - Clienti che prenotano e comprano capi, amministratore sistema, dipendenti che gestiscono l'inserimento e la rimozione dei capi dal sistema DB, installatori e formatori (azienda SONYSZ Society)
-Altri - Negozi che ospiteranno i terminali
-Ambito del progetto
+- ricerca con singolo elemento
+- ricerca con elementi multipli
+3. Rimozione di un prodotto dal sistema
+- rimozione dalla ricerca
+### Terminale
+1. Componenti Hardware
+- Touchscreen
+- Scanner codice a barre
+- Collegamento alla rete interna tramite scheda Wireless
+2. Software
+- Interfaccia front-end dedicata ai clienti
+### Sito
+1. Login -Tramite ID & password
+- Tramite username & password
+- Richiesta di recupero ID/username
+- Richiesta di recupero password
+1. Pagina di inserimento del prodotto
+2. Pagina di ricerca del prodotto
+- Ricerca prodotto
+- Eliminazione prodotto (per gli utenti autorizzati)
+- Prenotazione prodotto
+## Attori principali e ruolo
+1. Project Manager - Curuliuc Sebastian
+2. Cliente - Azienda BBT SaS
+3. Sviluppatori - Curuliuc Sebastian, Paolo Pedone
+4. Autori documenti - Curuliuc Sebastian, Paolo Pedone
+5. Utenti - Clienti che prenotano e comprano capi, amministratore sistema, dipendenti che gestiscono l'inserimento e la rimozione dei capi dal sistema DB, installatori e formatori (azienda SONYSZ Society)
+6. Altri - Negozi che ospiteranno i terminali
+## Ambito del progetto
 I vincoli che ci sono stati dati dall'azienda BBT SaS, dopo le varie riunioni sono:
 
-Terminali in ogni negozio
-dovranno essere collegati alla rete interna per collegarsi nel D, saper leggere i codici a barre
-Sicurezza nel sito con firewall di ultima generazione
-L'interfaccia
-l'interfaccia dovrà essere userfriendly, cosi che ogni utente si trova a suo agio mentre la usa e sia semplice
-Autenticazione
-al login, che sia cliente o dipendente, si dovrà autentificarsi con un documento valido affinché ne dimostri l'autenticità della persona che è dietro lo schermo.
-Analisi dei rischi
+1. Terminali in ogni negozio
+- dovranno essere collegati alla rete interna per collegarsi nel D, saper leggere i codici a barre
+2. Sicurezza nel sito con firewall di ultima generazione
+3. L'interfaccia
+- l'interfaccia dovrà essere userfriendly, cosi che ogni utente si trova a suo agio mentre la usa e sia semplice
+4. Autenticazione
+- al login, che sia cliente o dipendente, si dovrà autentificarsi con un documento valido affinché ne dimostri l'autenticità della persona che è dietro lo schermo.
+### Analisi dei rischi
 I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:
 
-Imprevisti tecnici (errori, problemi o perdita di dati)
-Si supera il budget previsto, anche quello per gli imprevisti
-Superamento del tempo previsto, o per causa di uno sbaglio dei lavoratori o per un indecisione o un cambio di progetto all'ultimo da parte del cliente
-La qualità del risultato finale potrebbe non piacere al cliente
-Compromissioni della sicurezza nei sistemi
+- Imprevisti tecnici (errori, problemi o perdita di dati)
+- Si supera il budget previsto, anche quello per gli imprevisti
+- Superamento del tempo previsto, o per causa di uno sbaglio dei lavoratori o per un indecisione o un cambio di progetto all'ultimo da parte del cliente
+- La qualità del risultato finale potrebbe non piacere al cliente
+- Compromissioni della sicurezza nei sistemi
 
 ## Analisi Risorse Umane
 La nostra azienda ha solo due persone disponibili, le quali avranno per forza più ruoli da svolgere:
 
--Project Manager - Curuliuc Sebastian
+- Project Manager - Curuliuc Sebastian
 - Tech Manager - Curuliuc Sebastian
 - Lead Designer - Curuliuc Sebastian, Paolo Pedone
 - Documentation Developer - Curuliuc Seabstian, Paolo Pedone
