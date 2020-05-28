@@ -58,7 +58,7 @@ I vincoli che ci sono stati dati dall'azienda BBT SaS, dopo le varie riunioni so
 - l'interfaccia dovrà essere userfriendly, cosi che ogni utente si trova a suo agio mentre la usa e sia semplice
 4. Autenticazione
 - al login, che sia cliente o dipendente, si dovrà autentificarsi con un documento valido affinché ne dimostri l'autenticità della persona che è dietro lo schermo.
-### Analisi dei rischi
+## Analisi dei rischi
 I rischi in cui possiamo incorrere durante lo sviluppo e la progettazione di questo progetto sono:
 
 - Imprevisti tecnici (errori, problemi o perdita di dati)
@@ -77,7 +77,7 @@ La nostra azienda ha solo due persone disponibili, le quali avranno per forza pi
 - Tester - Paolo Pedone
 - Back-end Developer - Paolo Pedone
 - Full-Stack Developer - Curuliuc Seabstian, Paolo Pedone
-
+## Matrice delle responsabilità (RACI)
 ![](https://github.com/Paolinobomber99/SONYSZ-Society-Software-Project/blob/master/RACI%20SONYSZ%20SOCIETY.PNG)
 ## Piano dei costi
 Si dovrà tenere conto di tre variabili dei costi:
