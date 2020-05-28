@@ -97,7 +97,7 @@ Si dovrà tenere conto di tre variabili dei costi:
 ![](https://github.com/Paolinobomber99/SONYSZ-Society-Software-Project/blob/master/wbs.png)
 
 ## Piano logico temporale
-![](https://raw.githubusercontent.com/Paolinobomber99/SONYSZ-Society-Software-Project/master/Planning%20Roadmap%20(2).png)
+![](https://github.com/Paolinobomber99/SONYSZ-Society-Software-Project/blob/master/Planning%20Roadmap%20(2).png)
 ## Milestones
 - Inizio pianificazione lavoro
 - Generazione tabelle DataBase
