@@ -8,7 +8,7 @@ Abbiamo preso in considerazione la suddivisione **Two Tier**.
 
 - Nelle macchine e nei terminali dei negozi verrà installato un thin client;
 - A lato server verranno supportati i livelli di logica applicativa e di accesso ai dati.
-### Front-end
+# Front-end
 Sarà diviso in due categorie: **clienti** e **dipendenti**;
 
 Dovrà essere il più user friendly possibile, in modo che sia facile da usare da qualsiasi utente( che sia dipendente o cliente) ed essere il più leggero possibile, in termini di consumo e utilizzo dati. Si dovrà testare ogni sua funzionalità e dovrà essere supportato da ogni tipo di sistema operativo.
