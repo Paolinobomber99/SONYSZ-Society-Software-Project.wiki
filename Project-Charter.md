@@ -94,7 +94,7 @@ Si dovrà tenere conto di tre variabili dei costi:
 2. Le previsioni dei costi in totale sono di 26500 EURO.
 
 ## Work Breakdownd Structure
-![](https://raw.githubusercontent.com/CuruliucSebastian5CiPeano/GPO-Software-Project-SONYSZ-Society-/master/wbs.PNG)
+![](https://github.com/Paolinobomber99/SONYSZ-Society-Software-Project/blob/master/wbs.png)
 
 ## Piano logico temporale
 ![](https://raw.githubusercontent.com/Paolinobomber99/SONYSZ-Society-Software-Project/master/Planning%20Roadmap%20(2).png)
